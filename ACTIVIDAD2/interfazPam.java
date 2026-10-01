@@ -25,7 +25,7 @@ public class interfazPam{
 
             switch (opcion) {
 
-                case 1:
+                case 1: 
 
                     System.out.println(pam.ReglamentoPOO());
 
