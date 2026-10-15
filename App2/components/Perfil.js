@@ -1,12 +1,19 @@
-import { View, Text } from 'react-native'
+import { View, Text, Button} from 'react-native'
+import { useState} from 'react'
 
-export const Perfil = () => {
+export const Perfil = ({nombre, carrera, materia, cuatri}) => {
+    const[mostrar, setMostrar]= useState(false)
     return (
         <View>
-            <Text>Nombre: Jesús García</Text>
-            <Text>Carrera: Ingeniería en TIID</Text>
-            <Text>Materia: Aplicaciones Móviles</Text>
-            <Text>Cuatrimestre: 4</Text>
+            <Text>{nombre}</Text>
+            { mostrar &&
+            <>
+            <Text>{carrera}</Text>
+            <Text>{materia}</Text>
+            <Text>{cuatri}</Text>
+            </>
+            }
+            <Button title='Ver Perfil' onPress={()=>setMostrar(!mostrar)}></Button>
         </View>
     )
 }

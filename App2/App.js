@@ -15,7 +15,10 @@ export default function App() {
       <Image source={require('./assets/wave.png')}></Image>
       <Saludo></Saludo>
       <Saludo2></Saludo2>
-      <Perfil/>
+      <Perfil nombre="jesus garcia" 
+      carrera="TIID"
+      materia="app movil"
+      cuatri="4"/>
       <StatusBar style="auto" />
     </View>
 
