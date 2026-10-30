@@ -1,40 +1,36 @@
-/*1. ZONA DE IMPORTACIONES */
-import { StyleSheet,View,Text,Button} from 'react-native';
+import { StyleSheet, View , Text, ScrollView} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import SafeAreaEjemplo from '../components/SafeAreaEjemplo';
 import ScrollViewEjemplo from '../components/ScrollViewEjemplo';
 
-
-
-/*2. ZONA DE MAIN(conponentes o screens)*/
+/* 2.ZONA DEL MAIN(COMPONENTES, SCREENS) / EJECUCION*/
 export default function SafeScreen() {
   return (
-    
+      <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
 
-    <SafeAreaView style={styles.container}>
-      <Text>Aqui va la practica 10</Text>
-      <SafeAreaEjemplo/>
+      <Text style={styles.tituloPrincipal}>
+        Aqui va la practica 10 - equipo de dulce
+      </Text>
+
+      <SafeAreaEjemplo />
+
       <ScrollViewEjemplo/>
-
-    </SafeAreaView>
-
+      </SafeAreaView>
   );
 }
-
-/*3 ZONA ESTILOS*/
+/* 3.ZONA DE LA ESTETICA */
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    flexDirection:'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  tituloPrincipal:{
-    fontSize:24,
-    textWeight: 'bold',
+ container: {
+  flex: 1,
+  backgroundColor: '#ffffff',
+  padding:15,
+},
+  tituloPrincipal: {
+    fontSize: 24,
+    fontWeight: 'bold',
     textAlign: 'center',
-    marginBottom:15
-  }
-  
+    marginBottom: 15,
+  },
+   
+
 });
