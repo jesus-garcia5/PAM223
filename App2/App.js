@@ -1,8 +1,9 @@
 
 /*1. ZONA DE IMPORTACIONES */
+import React from 'react';
 import { StyleSheet,View,} from 'react-native';
 import MenuScreen from './screens/MenuScreen';
-import {SafeAreaProvider} from 'react-native-safe-area-context';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 /*2. ZONA DE MAIN(conponentes o screens)*/
 export default function App() {

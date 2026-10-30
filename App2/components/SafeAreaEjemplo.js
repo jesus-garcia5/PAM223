@@ -1,6 +1,6 @@
 import {use, useState} from 'react';
 import { StyleSheet, Text, Button } from 'react-native';
-import {SafeAreaView} from 'react-native-safe-context'
+import {SafeAreaView} from 'react-native-safe-area-context'
 
 export default function SafeAreaEjemplo(){
     const[mensaje,setMensaje] = useState('Bienvenidos a nuetra practica')

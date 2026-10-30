@@ -2,7 +2,6 @@
 import { StyleSheet,View,Text,Button} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import SafeAreaEjemplo from '../components/SafeAreaEjemplo';
-import SafeAreaEjemplo from '../components/SafeAreaEjemplo';
 import ScrollViewEjemplo from '../components/ScrollViewEjemplo';
 
 
