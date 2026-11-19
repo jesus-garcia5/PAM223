@@ -4,7 +4,10 @@ import { useState } from 'react';
 import SafeScreen from './SafeScreen';
 import PressableScreen from './PressableScreen';
 import TarjetasScreen from './TarjetasScreen';
-import FlatSectionScreen from './FlatSectionScreen ';
+import ListasScreen from './ListasScreen';
+import ActivityScreen from './ActivityScreen';
+import ModalBottomScreen from './ModalBottomScreen';
+
 
 /* 2. ZONA DE MAIN (componentes o screens) */
 export default function MenuScreen() {
@@ -21,7 +24,11 @@ export default function MenuScreen() {
             return <TarjetasScreen />;
 
         case 'flat':
-            return <FlatSectionScreen />;
+            return <ListasScreen />;
+        case 'acty':
+            return <ActivityScreen/>;
+        case 'moda':
+            return <ModalBottomScreen/>
 
         case 'menu':
         default:
@@ -47,6 +54,14 @@ export default function MenuScreen() {
                     <Button
                         title="Practicas Flat y Section"
                         onPress={() => setScreen('flat')}
+                    />
+                    <Button
+                        title="Practicas Activity"
+                        onPress={() => setScreen('acty')}
+                    />
+                    <Button
+                        title="Practicas Modal"
+                        onPress={() => setScreen('moda')}
                     />
                 </View>
             );
